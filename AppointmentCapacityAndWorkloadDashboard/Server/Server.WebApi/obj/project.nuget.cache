@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "6vmmrowC6+o=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\A2874701\\source\\repos\\FInalProject\\AppointmentCapacityAndWorkloadDashboard\\Server\\Server.WebApi\\Server.WebApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\A2874701\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.9\\microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "C:\\Users\\A2874701\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "C:\\Users\\A2874701\\source\\repos\\FInalProject\\AppointmentCapacityAndWorkloadDashboard\\Server\\Server.WebApi\\Server.WebApi.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\A2874701\\source\\repos\\FInalProject\\AppointmentCapacityAndWorkloadDashboard\\Server\\Server.WebApi\\Server.WebApi.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
