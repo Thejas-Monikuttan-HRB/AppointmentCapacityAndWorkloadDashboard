@@ -1,2 +1,6 @@
 <Solution>
+  <Project Path="Server.Application/Server.Application.csproj" Id="2a99fc83-1a5d-4b8a-9cae-eff4546860f4" />
+  <Project Path="Server.Core/Server.Core.csproj" Id="fb48b99c-77ab-4d3e-9d15-567ebc9f0d40" />
+  <Project Path="Server.Infrastructure/Server.Infrastructure.csproj" Id="74de8e51-5b93-44c0-92ec-0dd7dd02fd50" />
+  <Project Path="Server.WebApi/Server.WebApi.csproj" Id="bdaab2cb-b43f-49d1-a808-e57d0dcad419" />
 </Solution>
